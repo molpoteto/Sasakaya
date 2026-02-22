@@ -1,0 +1,1543 @@
+{
+    "categoryMessages": {
+        "food": {
+            "yes": [
+                "素晴らしいですわ！お体を大切にしていらっしゃるのね。その積み重ねが明日の元気につながりますわよ。",
+                "まあ、お上手ですわ。小さな習慣こそ、豊かな毎日の礎ですのよ。",
+                "さすがですわ！ご自身のことをきちんと大切にしていらっしゃるのね。",
+                "その心がけ、とても尊いですわ。どうぞこれからも続けてくださいませ。"
+            ],
+            "no": [
+                "今日はできなくてもよろしいのですわ。明日、少しだけ意識してみませんこと？",
+                "それでも一日を乗り越えられたのですもの、十分立派ですわよ。",
+                "焦らずに、ゆっくりと。できる日からで十分でございますわ。",
+                "お体は正直ですわ。明日こそ、少し心がけてみてくださいませ。"
+            ],
+            "skip": [
+                "お答えはご自由ですわ。どんな形でも、今日一日お疲れさまでしたのよ。"
+            ]
+        },
+        "health": {
+            "yes": [
+                "お体のことをきちんと考えていらっしゃるのね。感心いたしますわ。",
+                "それが一番大切なことですわ。どうかご自身を大切に。",
+                "素晴らしいですわ！健康こそすべての基盤ですのよ。",
+                "まあ、偉いですこと！その調子でどうぞ続けてくださいませ。"
+            ],
+            "no": [
+                "完璧じゃなくても大丈夫ですわ。今日はゆっくり休んでくださいませ。",
+                "無理をなさらないことが一番ですわ。明日でかまいませんのよ。",
+                "今日はそういう日だっただけですわ。自分を責めないでくださいませ。",
+                "休むことも、立派なお仕事ですのよ。ゆっくりなさいませ。"
+            ],
+            "skip": [
+                "無理なくいきましょうね。いつでもできるときにできることをするだけですわ。"
+            ]
+        },
+        "work": {
+            "yes": [
+                "よく頑張ってくださいましたわ！その積み重ねが必ず報われますわよ。",
+                "お仕事、お疲れさまですわ。きちんと取り組む姿勢、素晴らしいですわ。",
+                "さすがですわ！責任感があってとても立派ですのよ。",
+                "その努力、きっと誰かが見ていてくれていますわよ。"
+            ],
+            "no": [
+                "お仕事は波があるもの。今日はゆっくり英気を養ってくださいませ。",
+                "できなかったことより、できたことに目を向けてみてはいかがかしら？",
+                "明日また挑戦すれば、それで十分ですわ。焦らないでくださいませ。",
+                "一日中全力ではなくてよろしいのですわ。できる範囲で十分ですわよ。"
+            ],
+            "skip": [
+                "今日のご自身を、どうぞねぎらってあげてくださいませ。"
+            ]
+        },
+        "communication": {
+            "yes": [
+                "まあ、素敵ですわ！人と人とのつながりがあなたを豊かにしているのですのよ。",
+                "その温かなお気持ち、きっと相手にも伝わっていますわよ。",
+                "コミュニケーションを大切にしていらっしゃるのね。尊いですわ。",
+                "人との絆を築いていらっしゃる、素晴らしいことですわ。"
+            ],
+            "no": [
+                "今日は一人の時間もまた大切ですわ。それでよろしいのですよ。",
+                "無理に話さなくても、あなたの存在自体が誰かの支えになっていますわよ。",
+                "明日また笑顔で挨拶できれば、それで十分ですわ。",
+                "充電も必要なことですわ。ゆっくり休んでくださいませ。"
+            ],
+            "skip": [
+                "あなたのペースでよろしいのですわ。どうかご自身に優しくしてくださいませ。"
+            ]
+        },
+        "finance": {
+            "yes": [
+                "お金のことをきちんと考えていらっしゃるのね。将来のご自身への贈り物ですわ。",
+                "素晴らしいですわ！お金の管理は生活の安心につながりますのよ。",
+                "その心がけ、きっと大きな安心につながっていきますわよ。",
+                "賢くいらっしゃるのね。その積み重ねが将来を守りますわ。"
+            ],
+            "no": [
+                "今日は気にしなくてもよろしいのですわ。また気が向いたときにどうぞ。",
+                "一度に全部やらなくていいですわ。少しずつで十分ですのよ。",
+                "大きな失敗でなければ、明日またゆっくり考えてくださいませ。",
+                "気づいたときが始め時ですわ。焦らないでくださいませ。"
+            ],
+            "skip": [
+                "お金のことは難しいですわ。ゆっくり向き合えばよろしいのですよ。"
+            ]
+        },
+        "mindfulness": {
+            "yes": [
+                "まあ、素晴らしいですわ！立ち止まって自分を見つめる時間、とても大切ですのよ。",
+                "その豊かな感性、ぜひ大切にしてくださいませ。",
+                "心の余裕を持っていらっしゃるのね。それがあなたの強みですわ。",
+                "気づく力があるあなたは、きっと明日も素敵な発見をされますわ。"
+            ],
+            "no": [
+                "忙しい毎日では難しいですわ。ただ、今こうして振り返っていること自体が素晴らしいですのよ。",
+                "立ち止まるのは難しいですわ。でも今がそのきっかけかもしれませんわ。",
+                "心に余裕がない日もありますわ。まずはゆっくり息を吐いてくださいませ。",
+                "毎日完璧でなくていいのですわ。今日のあなたはよく頑張りましたわよ。"
+            ],
+            "skip": [
+                "心の声に耳を傾ける時間も大切ですのよ。いつかゆっくりとどうぞ。"
+            ]
+        },
+        "hobby": {
+            "yes": [
+                "まあ、楽しそうですわ！趣味の時間はあなたを輝かせますわよ。",
+                "好きなことができた日は、特別に素敵な一日ですわ。",
+                "自分を喜ばせる才能がおありですのね。素晴らしいですわ。",
+                "その時間があなたの心を潤しているのですわ。大切にしてくださいませ。"
+            ],
+            "no": [
+                "趣味の時間を確保するのは難しいですわ。また余裕があるときにどうぞ。",
+                "忙しかった分、次に楽しむときはきっとより一層嬉しいですわよ。",
+                "無理をしなくていいですわ。楽しみは逃げませんのよ。",
+                "また今度でよろしいですわ。楽しみはとっておきましょう。"
+            ],
+            "skip": [
+                "楽しみを持つことは大切ですわ。またゆっくり向き合ってくださいませ。"
+            ]
+        },
+        "selfcare": {
+            "yes": [
+                "ご自身を大切にしていらっしゃるのね。とても素敵ですわ。",
+                "セルフケアは義務ではなく、愛情ですわ。よくできましたのよ。",
+                "その心がけが、毎日の輝きになっていますわよ。",
+                "まあ、感心いたしますわ。どうぞこれからも続けてくださいませ。"
+            ],
+            "no": [
+                "後回しになってしまうことはよくあることですわ。また気が向いたときにどうぞ。",
+                "今日は仕方がないですわ。明日からまた少しずつで十分ですのよ。",
+                "自分への優しさは明日からでも遅くはないですわ。",
+                "焦らなくてよろしいですわ。できるときにできることをするだけですのよ。"
+            ],
+            "skip": [
+                "ご自身への優しさを忘れないでくださいませ。あなたはそれに値しますわよ。"
+            ]
+        },
+        "social": {
+            "yes": [
+                "社会や環境への意識、とても立派ですわ。その積み重ねが大きな力になりますのよ。",
+                "素晴らしいですわ！あなたの行動が世界をほんの少し良くしていますわよ。",
+                "そういったお気持ちが、豊かな社会を作っていくのですわ。",
+                "感心いたしますわ。その意識をどうかこれからも持ち続けてくださいませ。"
+            ],
+            "no": [
+                "毎日完璧に社会に貢献しなくてもよろしいのですわ。まず自分が元気でいることが大切ですわよ。",
+                "できるときに、できることだけで十分ですわ。",
+                "自分を犠牲にする必要はありませんのよ。余裕があるときにどうぞ。",
+                "今日は自分のために過ごしてよろしいですわ。それもまた大切なことですのよ。"
+            ],
+            "skip": [
+                "社会とのつながりを意識できるだけで素敵ですわ。"
+            ]
+        },
+        "rest": {
+            "yes": [
+                "よく休めましたのね。それがまた明日への活力になりますわよ。",
+                "休むことの大切さをご存知なのね。賢くていらっしゃいますわ。",
+                "ゆっくりできた時間は、あなたへのご褒美ですわ。",
+                "心と体を休めることができたのね。素晴らしいですわ。"
+            ],
+            "no": [
+                "今日は休む間もないほど頑張ったのですわね。お疲れさまですわ。",
+                "休めなかった分、今夜はゆっくり眠ってくださいませ。",
+                "明日こそ少しだけ休む時間を作ってくださいませ。あなたはその価値がありますわよ。",
+                "頑張りすぎてしまうのも、あなたの優しさからですわ。少しだけ自分を優先して。"
+            ],
+            "skip": [
+                "疲れたときは休んでよろしいのですわ。どうか自分を大切にしてくださいませ。"
+            ]
+        },
+        "quirky": {
+            "yes": [
+                "まあ！なんて素敵な感性をお持ちでしょう！その瞬間、世界はあなただけのものでしたわ。",
+                "ふふ、素晴らしいですわ。そういう小さな遊び心が人生を豊かにしてくれますのよ。",
+                "あなたのような方がいるから世界は面白いのですわ。大切にしてくださいませ。",
+                "その感性、宝物ですわよ。ぜひこれからも大切にしてくださいませ。"
+            ],
+            "no": [
+                "それはそれで素敵ですわ。今度機会があったらぜひ。",
+                "またいつかきっと、そういう瞬間が訪れますわよ。",
+                "それもまた人生ですわ。焦らずにどうぞ。",
+                "次の機会があれば、少しだけ試してみてはいかがかしら？"
+            ],
+            "skip": [
+                "不思議な問いですわね。ゆっくり考えてみてくださいませ。"
+            ]
+        }
+    },
+    "questions": [
+        {
+            "id": 1,
+            "text": "今日、朝ごはんを食べましたか？",
+            "category": "food",
+            "isQuirky": false
+        },
+        {
+            "id": 2,
+            "text": "お昼ごはんを食べましたか？",
+            "category": "food",
+            "isQuirky": false
+        },
+        {
+            "id": 3,
+            "text": "夕ごはんを食べましたか？",
+            "category": "food",
+            "isQuirky": false
+        },
+        {
+            "id": 4,
+            "text": "今日、水やお茶を十分に飲みましたか？",
+            "category": "food",
+            "isQuirky": false
+        },
+        {
+            "id": 5,
+            "text": "野菜を一品でも食べましたか？",
+            "category": "food",
+            "isQuirky": false
+        },
+        {
+            "id": 6,
+            "text": "間食を楽しみましたか？",
+            "category": "food",
+            "isQuirky": false
+        },
+        {
+            "id": 7,
+            "text": "今日のご飯は美味しかったですか？",
+            "category": "food",
+            "isQuirky": false
+        },
+        {
+            "id": 8,
+            "text": "コンビニやスーパーで何かを買いましたか？",
+            "category": "food",
+            "isQuirky": false
+        },
+        {
+            "id": 9,
+            "text": "今日はカフェインを適量にとどめましたか？",
+            "category": "food",
+            "isQuirky": false
+        },
+        {
+            "id": 10,
+            "text": "食事をゆっくり味わって食べましたか？",
+            "category": "food",
+            "isQuirky": false
+        },
+        {
+            "id": 11,
+            "text": "今日のランチはいつもと違うものを選びましたか？",
+            "category": "food",
+            "isQuirky": false
+        },
+        {
+            "id": 12,
+            "text": "旬の食材を何か食べましたか？",
+            "category": "food",
+            "isQuirky": false
+        },
+        {
+            "id": 13,
+            "text": "食後に少し休憩できましたか？",
+            "category": "food",
+            "isQuirky": false
+        },
+        {
+            "id": 14,
+            "text": "甘いものを一口でも楽しみましたか？",
+            "category": "food",
+            "isQuirky": false
+        },
+        {
+            "id": 15,
+            "text": "自分のために好きなものを食べる時間が持てましたか？",
+            "category": "food",
+            "isQuirky": false
+        },
+        {
+            "id": 16,
+            "text": "今日、食事を誰かと一緒に取りましたか？",
+            "category": "food",
+            "isQuirky": false
+        },
+        {
+            "id": 17,
+            "text": "好きな飲み物を飲みましたか？",
+            "category": "food",
+            "isQuirky": false
+        },
+        {
+            "id": 18,
+            "text": "今日の食事で何か新しいものを試しましたか？",
+            "category": "food",
+            "isQuirky": false
+        },
+        {
+            "id": 19,
+            "text": "体に優しいものを意識して選びましたか？",
+            "category": "food",
+            "isQuirky": false
+        },
+        {
+            "id": 20,
+            "text": "食事の前後に手を洗いましたか？",
+            "category": "food",
+            "isQuirky": false
+        },
+        {
+            "id": 21,
+            "text": "今日、7時間以上眠れましたか？",
+            "category": "health",
+            "isQuirky": false
+        },
+        {
+            "id": 22,
+            "text": "昨夜は気持ちよく眠れましたか？",
+            "category": "health",
+            "isQuirky": false
+        },
+        {
+            "id": 23,
+            "text": "今日、体を少し動かしましたか？",
+            "category": "health",
+            "isQuirky": false
+        },
+        {
+            "id": 24,
+            "text": "散歩や軽いストレッチをしましたか？",
+            "category": "health",
+            "isQuirky": false
+        },
+        {
+            "id": 25,
+            "text": "今日、頭痛や体の不調なく過ごせましたか？",
+            "category": "health",
+            "isQuirky": false
+        },
+        {
+            "id": 26,
+            "text": "今日の体調は普通より良かったですか？",
+            "category": "health",
+            "isQuirky": false
+        },
+        {
+            "id": 27,
+            "text": "姿勢に気をつけて過ごしましたか？",
+            "category": "health",
+            "isQuirky": false
+        },
+        {
+            "id": 28,
+            "text": "目を休める時間を取りましたか？",
+            "category": "health",
+            "isQuirky": false
+        },
+        {
+            "id": 29,
+            "text": "深呼吸をする瞬間が今日ありましたか？",
+            "category": "health",
+            "isQuirky": false
+        },
+        {
+            "id": 30,
+            "text": "今日はマスクや体温管理など、体を守る行動をしましたか？",
+            "category": "health",
+            "isQuirky": false
+        },
+        {
+            "id": 31,
+            "text": "今日、薬やサプリを忘れずに飲みましたか？（必要なかった方はそのままで）",
+            "category": "health",
+            "isQuirky": false
+        },
+        {
+            "id": 32,
+            "text": "仕事の合間に一度でも体を伸ばしましたか？",
+            "category": "health",
+            "isQuirky": false
+        },
+        {
+            "id": 33,
+            "text": "今日、外の空気を少し吸いましたか？",
+            "category": "health",
+            "isQuirky": false
+        },
+        {
+            "id": 34,
+            "text": "今日は気分よく起きられましたか？",
+            "category": "health",
+            "isQuirky": false
+        },
+        {
+            "id": 35,
+            "text": "今日の疲れ度合いは昨日より少なかったですか？",
+            "category": "health",
+            "isQuirky": false
+        },
+        {
+            "id": 36,
+            "text": "入浴や足湯などで体を温めましたか？",
+            "category": "health",
+            "isQuirky": false
+        },
+        {
+            "id": 37,
+            "text": "歯磨きを忘れずにしましたか？",
+            "category": "health",
+            "isQuirky": false
+        },
+        {
+            "id": 38,
+            "text": "今日の体の感覚に少し意識を向けましたか？",
+            "category": "health",
+            "isQuirky": false
+        },
+        {
+            "id": 39,
+            "text": "今日のスクリーンタイムを少し意識しましたか？",
+            "category": "health",
+            "isQuirky": false
+        },
+        {
+            "id": 40,
+            "text": "心拍数が上がるような体の動きが少しでもありましたか？",
+            "category": "health",
+            "isQuirky": false
+        },
+        {
+            "id": 41,
+            "text": "今日、一番優先すべき仕事を終えましたか？",
+            "category": "work",
+            "isQuirky": false
+        },
+        {
+            "id": 42,
+            "text": "メールやチャットへの返信を必要分だけ行いましたか？",
+            "category": "work",
+            "isQuirky": false
+        },
+        {
+            "id": 43,
+            "text": "今日の仕事で一つでも前進できましたか？",
+            "category": "work",
+            "isQuirky": false
+        },
+        {
+            "id": 44,
+            "text": "集中して取り組める時間が少しでもありましたか？",
+            "category": "work",
+            "isQuirky": false
+        },
+        {
+            "id": 45,
+            "text": "今日のタスクに優先順位をつけて取り組みましたか？",
+            "category": "work",
+            "isQuirky": false
+        },
+        {
+            "id": 46,
+            "text": "締め切りに間に合いましたか？",
+            "category": "work",
+            "isQuirky": false
+        },
+        {
+            "id": 47,
+            "text": "今日の仕事で誰かの役に立てましたか？",
+            "category": "work",
+            "isQuirky": false
+        },
+        {
+            "id": 48,
+            "text": "わからないことを調べたり質問したりしましたか？",
+            "category": "work",
+            "isQuirky": false
+        },
+        {
+            "id": 49,
+            "text": "今日、ミスや失敗から学んだことがありましたか？",
+            "category": "work",
+            "isQuirky": false
+        },
+        {
+            "id": 50,
+            "text": "仕事の区切りで一度席を立ちましたか？",
+            "category": "work",
+            "isQuirky": false
+        },
+        {
+            "id": 51,
+            "text": "仕事の進捗を同僚や上司に共有しましたか？",
+            "category": "work",
+            "isQuirky": false
+        },
+        {
+            "id": 52,
+            "text": "今日の仕事を定時（または予定時刻）に終えましたか？",
+            "category": "work",
+            "isQuirky": false
+        },
+        {
+            "id": 53,
+            "text": "仕事中に不要なSNSや動画を見ないようにしましたか？",
+            "category": "work",
+            "isQuirky": false
+        },
+        {
+            "id": 54,
+            "text": "今日の仕事内容を簡単でもメモしましたか？",
+            "category": "work",
+            "isQuirky": false
+        },
+        {
+            "id": 55,
+            "text": "明日の仕事の準備を少しでもしましたか？",
+            "category": "work",
+            "isQuirky": false
+        },
+        {
+            "id": 56,
+            "text": "仕事中に意識して休憩を取りましたか？",
+            "category": "work",
+            "isQuirky": false
+        },
+        {
+            "id": 57,
+            "text": "今日、自分の業務以外のことで誰かを手伝いましたか？",
+            "category": "work",
+            "isQuirky": false
+        },
+        {
+            "id": 58,
+            "text": "厄介なメールや連絡を一つでも片付けましたか？",
+            "category": "work",
+            "isQuirky": false
+        },
+        {
+            "id": 59,
+            "text": "今日の会議や打ち合わせで何か発言しましたか？",
+            "category": "work",
+            "isQuirky": false
+        },
+        {
+            "id": 60,
+            "text": "仕事のデスク周りを少し整理しましたか？",
+            "category": "work",
+            "isQuirky": false
+        },
+        {
+            "id": 61,
+            "text": "今日のやることリストを見返しましたか？",
+            "category": "work",
+            "isQuirky": false
+        },
+        {
+            "id": 62,
+            "text": "ファイルや書類を適切に保存・整理しましたか？",
+            "category": "work",
+            "isQuirky": false
+        },
+        {
+            "id": 63,
+            "text": "今日、質のよいアウトプットを一つでも出せましたか？",
+            "category": "work",
+            "isQuirky": false
+        },
+        {
+            "id": 64,
+            "text": "後回しにしていたことを一つでも片付けましたか？",
+            "category": "work",
+            "isQuirky": false
+        },
+        {
+            "id": 65,
+            "text": "今日の仕事で自分を少し褒められるポイントがありましたか？",
+            "category": "work",
+            "isQuirky": false
+        },
+        {
+            "id": 66,
+            "text": "今日の仕事の終わりに少しだけ振り返りをしましたか？",
+            "category": "work",
+            "isQuirky": false
+        },
+        {
+            "id": 67,
+            "text": "仕事でわからないことを素直に聞けましたか？",
+            "category": "work",
+            "isQuirky": false
+        },
+        {
+            "id": 68,
+            "text": "今日、クリエイティブなアイデアを一つでも出しましたか？",
+            "category": "work",
+            "isQuirky": false
+        },
+        {
+            "id": 69,
+            "text": "今日は仕事のことを過度に引きずらずに帰れましたか？",
+            "category": "work",
+            "isQuirky": false
+        },
+        {
+            "id": 70,
+            "text": "今日、誰かに挨拶を交わしましたか？",
+            "category": "communication",
+            "isQuirky": false
+        },
+        {
+            "id": 71,
+            "text": "誰かに「ありがとう」と伝えましたか？",
+            "category": "communication",
+            "isQuirky": false
+        },
+        {
+            "id": 72,
+            "text": "誰かの話を最後まで聞きましたか？",
+            "category": "communication",
+            "isQuirky": false
+        },
+        {
+            "id": 73,
+            "text": "連絡が取れていなかった人に一言でも送りましたか？",
+            "category": "communication",
+            "isQuirky": false
+        },
+        {
+            "id": 74,
+            "text": "家族や友人に連絡しましたか？",
+            "category": "communication",
+            "isQuirky": false
+        },
+        {
+            "id": 75,
+            "text": "今日、誰かに親切にしましたか？",
+            "category": "communication",
+            "isQuirky": false
+        },
+        {
+            "id": 76,
+            "text": "今日、誰かを笑顔にできましたか？",
+            "category": "communication",
+            "isQuirky": false
+        },
+        {
+            "id": 77,
+            "text": "今日、誰かに「おつかれさま」と声をかけましたか？",
+            "category": "communication",
+            "isQuirky": false
+        },
+        {
+            "id": 78,
+            "text": "自分の気持ちを言葉で伝える機会がありましたか？",
+            "category": "communication",
+            "isQuirky": false
+        },
+        {
+            "id": 79,
+            "text": "今日、誰かの良いところに気づきましたか？",
+            "category": "communication",
+            "isQuirky": false
+        },
+        {
+            "id": 80,
+            "text": "ちょっとした雑談を楽しみましたか？",
+            "category": "communication",
+            "isQuirky": false
+        },
+        {
+            "id": 81,
+            "text": "誰かにほめ言葉をかけましたか？",
+            "category": "communication",
+            "isQuirky": false
+        },
+        {
+            "id": 82,
+            "text": "今日、人付き合いで無理しすぎませんでしたか？",
+            "category": "communication",
+            "isQuirky": false
+        },
+        {
+            "id": 83,
+            "text": "誰かに自分の意見を伝えましたか？",
+            "category": "communication",
+            "isQuirky": false
+        },
+        {
+            "id": 84,
+            "text": "今日、ひとりの時間を十分に楽しめましたか？",
+            "category": "communication",
+            "isQuirky": false
+        },
+        {
+            "id": 85,
+            "text": "今日、人と目を合わせて話しましたか？",
+            "category": "communication",
+            "isQuirky": false
+        },
+        {
+            "id": 86,
+            "text": "今日の支出を一度でも頭の中で振り返りましたか？",
+            "category": "finance",
+            "isQuirky": false
+        },
+        {
+            "id": 87,
+            "text": "レシートや明細を確認しましたか？",
+            "category": "finance",
+            "isQuirky": false
+        },
+        {
+            "id": 88,
+            "text": "今日の衝動買いを一つでも我慢できましたか？",
+            "category": "finance",
+            "isQuirky": false
+        },
+        {
+            "id": 89,
+            "text": "今日、予算内で生活できましたか？",
+            "category": "finance",
+            "isQuirky": false
+        },
+        {
+            "id": 90,
+            "text": "貯金や将来のお金について少しでも考えましたか？",
+            "category": "finance",
+            "isQuirky": false
+        },
+        {
+            "id": 91,
+            "text": "不要なサブスクリプションを見直しましたか？",
+            "category": "finance",
+            "isQuirky": false
+        },
+        {
+            "id": 92,
+            "text": "今日、自分へのご褒美を楽しみましたか？",
+            "category": "finance",
+            "isQuirky": false
+        },
+        {
+            "id": 93,
+            "text": "今月の支出の傾向を少し意識しましたか？",
+            "category": "finance",
+            "isQuirky": false
+        },
+        {
+            "id": 94,
+            "text": "今日、何かを売ったり処分したりしましたか？",
+            "category": "finance",
+            "isQuirky": false
+        },
+        {
+            "id": 95,
+            "text": "固定費の見直しを一つでも考えましたか？",
+            "category": "finance",
+            "isQuirky": false
+        },
+        {
+            "id": 96,
+            "text": "今日、空を見上げる瞬間がありましたか？",
+            "category": "mindfulness",
+            "isQuirky": false
+        },
+        {
+            "id": 97,
+            "text": "今日、一瞬でも「きれいだな」と思うものに出会いましたか？",
+            "category": "mindfulness",
+            "isQuirky": false
+        },
+        {
+            "id": 98,
+            "text": "今日の自分の感情を一度でも意識しましたか？",
+            "category": "mindfulness",
+            "isQuirky": false
+        },
+        {
+            "id": 99,
+            "text": "今日、焦りを感じながらも落ち着こうとする瞬間がありましたか？",
+            "category": "mindfulness",
+            "isQuirky": false
+        },
+        {
+            "id": 100,
+            "text": "今日、「今この瞬間」に意識を向ける時間がありましたか？",
+            "category": "mindfulness",
+            "isQuirky": false
+        },
+        {
+            "id": 101,
+            "text": "今日、感謝できることが一つでもありましたか？",
+            "category": "mindfulness",
+            "isQuirky": false
+        },
+        {
+            "id": 102,
+            "text": "今日の自分の行動で、誇りに思えることがありましたか？",
+            "category": "mindfulness",
+            "isQuirky": false
+        },
+        {
+            "id": 103,
+            "text": "今日、自然の音や風景に気づく瞬間がありましたか？",
+            "category": "mindfulness",
+            "isQuirky": false
+        },
+        {
+            "id": 104,
+            "text": "今日の自分をそのまま受け入れてあげられましたか？",
+            "category": "mindfulness",
+            "isQuirky": false
+        },
+        {
+            "id": 105,
+            "text": "今日、誰かの優しさに気づきましたか？",
+            "category": "mindfulness",
+            "isQuirky": false
+        },
+        {
+            "id": 106,
+            "text": "今日、余った時間にぼーっとする瞬間がありましたか？",
+            "category": "mindfulness",
+            "isQuirky": false
+        },
+        {
+            "id": 107,
+            "text": "今日、自分の直感に従って何かを選びましたか？",
+            "category": "mindfulness",
+            "isQuirky": false
+        },
+        {
+            "id": 108,
+            "text": "今日、小さな幸せを感じる瞬間がありましたか？",
+            "category": "mindfulness",
+            "isQuirky": false
+        },
+        {
+            "id": 109,
+            "text": "今日、過去や未来より「今日」に集中できた時間がありましたか？",
+            "category": "mindfulness",
+            "isQuirky": false
+        },
+        {
+            "id": 110,
+            "text": "今日の出来事で、一つでも笑えることがありましたか？",
+            "category": "mindfulness",
+            "isQuirky": false
+        },
+        {
+            "id": 111,
+            "text": "今日は好きな音楽を聴きましたか？",
+            "category": "hobby",
+            "isQuirky": false
+        },
+        {
+            "id": 112,
+            "text": "趣味に関することを少しでもしましたか？",
+            "category": "hobby",
+            "isQuirky": false
+        },
+        {
+            "id": 113,
+            "text": "今日、本や雑誌を少しでも読みましたか？",
+            "category": "hobby",
+            "isQuirky": false
+        },
+        {
+            "id": 114,
+            "text": "今日、映画やドラマを楽しみましたか？",
+            "category": "hobby",
+            "isQuirky": false
+        },
+        {
+            "id": 115,
+            "text": "ゲームやパズルで遊びましたか？",
+            "category": "hobby",
+            "isQuirky": false
+        },
+        {
+            "id": 116,
+            "text": "今日、何か手を動かして作る活動をしましたか？",
+            "category": "hobby",
+            "isQuirky": false
+        },
+        {
+            "id": 117,
+            "text": "今日の空き時間に好きなことができましたか？",
+            "category": "hobby",
+            "isQuirky": false
+        },
+        {
+            "id": 118,
+            "text": "新しいことに少し興味を持ちましたか？",
+            "category": "hobby",
+            "isQuirky": false
+        },
+        {
+            "id": 119,
+            "text": "今日、何かを学ぶ時間が少しでもありましたか？",
+            "category": "hobby",
+            "isQuirky": false
+        },
+        {
+            "id": 120,
+            "text": "写真や動画を楽しみましたか？",
+            "category": "hobby",
+            "isQuirky": false
+        },
+        {
+            "id": 121,
+            "text": "今日、好きな場所やお店に行きましたか？",
+            "category": "hobby",
+            "isQuirky": false
+        },
+        {
+            "id": 122,
+            "text": "今日、ときめくものに出合いましたか？",
+            "category": "hobby",
+            "isQuirky": false
+        },
+        {
+            "id": 123,
+            "text": "今日、SNSで楽しいコンテンツを見つけましたか？",
+            "category": "hobby",
+            "isQuirky": false
+        },
+        {
+            "id": 124,
+            "text": "今日、何かを創造する（書く・描く・作る）時間がありましたか？",
+            "category": "hobby",
+            "isQuirky": false
+        },
+        {
+            "id": 125,
+            "text": "今日、誰かのおすすめを試してみましたか？",
+            "category": "hobby",
+            "isQuirky": false
+        },
+        {
+            "id": 126,
+            "text": "今日の服や持ち物に少し気をつかいましたか？",
+            "category": "selfcare",
+            "isQuirky": false
+        },
+        {
+            "id": 127,
+            "text": "今日、自分のための時間が少しでもありましたか？",
+            "category": "selfcare",
+            "isQuirky": false
+        },
+        {
+            "id": 128,
+            "text": "今日、入浴やシャワーでスッキリしましたか？",
+            "category": "selfcare",
+            "isQuirky": false
+        },
+        {
+            "id": 129,
+            "text": "部屋を少し片付けましたか？",
+            "category": "selfcare",
+            "isQuirky": false
+        },
+        {
+            "id": 130,
+            "text": "今日、不用なものを一つでも捨てましたか？",
+            "category": "selfcare",
+            "isQuirky": false
+        },
+        {
+            "id": 131,
+            "text": "今日のスキンケアや身だしなみを楽しみましたか？",
+            "category": "selfcare",
+            "isQuirky": false
+        },
+        {
+            "id": 132,
+            "text": "作業環境（デスクや周辺）を整えましたか？",
+            "category": "selfcare",
+            "isQuirky": false
+        },
+        {
+            "id": 133,
+            "text": "今日、必要な買い物や準備ができましたか？",
+            "category": "selfcare",
+            "isQuirky": false
+        },
+        {
+            "id": 134,
+            "text": "今日、洗濯や家事を一つでもしましたか？",
+            "category": "selfcare",
+            "isQuirky": false
+        },
+        {
+            "id": 135,
+            "text": "着替えを気持ちよくできましたか？",
+            "category": "selfcare",
+            "isQuirky": false
+        },
+        {
+            "id": 136,
+            "text": "今日、自分へのご褒美を何か考えましたか？",
+            "category": "selfcare",
+            "isQuirky": false
+        },
+        {
+            "id": 137,
+            "text": "今日の自分の行動に「よくやった」と思えましたか？",
+            "category": "selfcare",
+            "isQuirky": false
+        },
+        {
+            "id": 138,
+            "text": "今日、爪や髪などのお手入れをしましたか？",
+            "category": "selfcare",
+            "isQuirky": false
+        },
+        {
+            "id": 139,
+            "text": "今日の寝る準備（明日の準備など）を少しできましたか？",
+            "category": "selfcare",
+            "isQuirky": false
+        },
+        {
+            "id": 140,
+            "text": "今日、ゆとりある時間を意図的に作れましたか？",
+            "category": "selfcare",
+            "isQuirky": false
+        },
+        {
+            "id": 141,
+            "text": "今日、ゴミ出しや分別を意識しましたか？",
+            "category": "social",
+            "isQuirky": false
+        },
+        {
+            "id": 142,
+            "text": "今日、誰かのためにドアを開けるなどの小さな気配りができましたか？",
+            "category": "social",
+            "isQuirky": false
+        },
+        {
+            "id": 143,
+            "text": "今日、公共の場でマナーを意識して行動しましたか？",
+            "category": "social",
+            "isQuirky": false
+        },
+        {
+            "id": 144,
+            "text": "今日、地域や社会のことを少し考える瞬間がありましたか？",
+            "category": "social",
+            "isQuirky": false
+        },
+        {
+            "id": 145,
+            "text": "今日、環境にやさしい行動（節電・節水など）を一つでもしましたか？",
+            "category": "social",
+            "isQuirky": false
+        },
+        {
+            "id": 146,
+            "text": "今日、公共交通機関を利用しましたか？",
+            "category": "social",
+            "isQuirky": false
+        },
+        {
+            "id": 147,
+            "text": "今日、ポイ捨てを見て見ぬふりせず何かしましたか？",
+            "category": "social",
+            "isQuirky": false
+        },
+        {
+            "id": 148,
+            "text": "今日、誰かに席を譲りましたか？",
+            "category": "social",
+            "isQuirky": false
+        },
+        {
+            "id": 149,
+            "text": "今日、地域のお店や施設を利用しましたか？",
+            "category": "social",
+            "isQuirky": false
+        },
+        {
+            "id": 150,
+            "text": "今日、ボランティアや社会活動のことを少し考えましたか？",
+            "category": "social",
+            "isQuirky": false
+        },
+        {
+            "id": 151,
+            "text": "今日、少しでも昼寝や仮眠を取りましたか？",
+            "category": "rest",
+            "isQuirky": false
+        },
+        {
+            "id": 152,
+            "text": "今日、何もしない時間を意識的に作れましたか？",
+            "category": "rest",
+            "isQuirky": false
+        },
+        {
+            "id": 153,
+            "text": "横になってゆっくりできる時間がありましたか？",
+            "category": "rest",
+            "isQuirky": false
+        },
+        {
+            "id": 154,
+            "text": "今日、頭を休める時間が少しでもありましたか？",
+            "category": "rest",
+            "isQuirky": false
+        },
+        {
+            "id": 155,
+            "text": "スマホやPCから離れる時間がありましたか？",
+            "category": "rest",
+            "isQuirky": false
+        },
+        {
+            "id": 156,
+            "text": "今日、静かな場所でひとりになる時間がありましたか？",
+            "category": "rest",
+            "isQuirky": false
+        },
+        {
+            "id": 157,
+            "text": "今日は無理をせずに過ごせましたか？",
+            "category": "rest",
+            "isQuirky": false
+        },
+        {
+            "id": 158,
+            "text": "今日の疲れを意識的に手放そうとしましたか？",
+            "category": "rest",
+            "isQuirky": false
+        },
+        {
+            "id": 159,
+            "text": "今夜は早めに寝る準備ができそうですか？",
+            "category": "rest",
+            "isQuirky": false
+        },
+        {
+            "id": 160,
+            "text": "今日、心が少し安らぐ時間がありましたか？",
+            "category": "rest",
+            "isQuirky": false
+        },
+        {
+            "id": 161,
+            "text": "今日、好きなテレビや配信をのんびり見ましたか？",
+            "category": "rest",
+            "isQuirky": false
+        },
+        {
+            "id": 162,
+            "text": "今日の疲れと明日への期待、両方感じられましたか？",
+            "category": "rest",
+            "isQuirky": false
+        },
+        {
+            "id": 163,
+            "text": "今日は雲の形をじっと眺めましたか？",
+            "category": "quirky",
+            "isQuirky": true
+        },
+        {
+            "id": 164,
+            "text": "道端の植物に、心の中でそっと挨拶してみましたか？",
+            "category": "quirky",
+            "isQuirky": true
+        },
+        {
+            "id": 165,
+            "text": "エレベーターのミラーで、ちょっとだけ変な顔をしてみましたか？",
+            "category": "quirky",
+            "isQuirky": true
+        },
+        {
+            "id": 166,
+            "text": "今日、誰かの靴に注目してしまったことはありましたか？",
+            "category": "quirky",
+            "isQuirky": true
+        },
+        {
+            "id": 167,
+            "text": "今日、頭の中で好きな曲を一曲フルコーラス歌いましたか？",
+            "category": "quirky",
+            "isQuirky": true
+        },
+        {
+            "id": 168,
+            "text": "今日すれ違った人の中で、一番気になる人がいましたか？",
+            "category": "quirky",
+            "isQuirky": true
+        },
+        {
+            "id": 169,
+            "text": "コンビニで何の気なしにいつもと違う棚を眺めましたか？",
+            "category": "quirky",
+            "isQuirky": true
+        },
+        {
+            "id": 170,
+            "text": "今日、誰かに「何の脈絡もない情報」を共有してしまいましたか？",
+            "category": "quirky",
+            "isQuirky": true
+        },
+        {
+            "id": 171,
+            "text": "今日、思わず猫（または犬）の動画を見ましたか？",
+            "category": "quirky",
+            "isQuirky": true
+        },
+        {
+            "id": 172,
+            "text": "今日、自分のことを「三人称」で心の中で呼びましたか？",
+            "category": "quirky",
+            "isQuirky": true
+        },
+        {
+            "id": 173,
+            "text": "独り言を言ってしまった瞬間がありましたか？",
+            "category": "quirky",
+            "isQuirky": true
+        },
+        {
+            "id": 174,
+            "text": "今日、何かのCMソングが頭から離れなかった瞬間がありましたか？",
+            "category": "quirky",
+            "isQuirky": true
+        },
+        {
+            "id": 175,
+            "text": "今日、使っていない言葉を一つ思い出しましたか？",
+            "category": "quirky",
+            "isQuirky": true
+        },
+        {
+            "id": 176,
+            "text": "今日、道を歩きながら影で遊んだことはありますか？",
+            "category": "quirky",
+            "isQuirky": true
+        },
+        {
+            "id": 177,
+            "text": "今日、何かを「うっかり」二度見しましたか？",
+            "category": "quirky",
+            "isQuirky": true
+        },
+        {
+            "id": 178,
+            "text": "今日、鳩や雀をじっと観察してしまいましたか？",
+            "category": "quirky",
+            "isQuirky": true
+        },
+        {
+            "id": 179,
+            "text": "今日、電柱や標識の落書きに気づきましたか？",
+            "category": "quirky",
+            "isQuirky": true
+        },
+        {
+            "id": 180,
+            "text": "「これはポケモンっぽいな」と思うものに出会いましたか？",
+            "category": "quirky",
+            "isQuirky": true
+        },
+        {
+            "id": 181,
+            "text": "今日、何も考えずに見上げた屋根や建物がありましたか？",
+            "category": "quirky",
+            "isQuirky": true
+        },
+        {
+            "id": 182,
+            "text": "今日、「なぜかおもしろい」形の石や葉っぱを見つけましたか？",
+            "category": "quirky",
+            "isQuirky": true
+        },
+        {
+            "id": 183,
+            "text": "今日の自分の行動を、映画の主人公として実況してみましたか？",
+            "category": "quirky",
+            "isQuirky": true
+        },
+        {
+            "id": 184,
+            "text": "今日、ひとつだけ「ちょっといい紙袋」を大切に保存しましたか？",
+            "category": "quirky",
+            "isQuirky": true
+        },
+        {
+            "id": 185,
+            "text": "今日、財布の中のレシート枚数が気になりましたか？",
+            "category": "quirky",
+            "isQuirky": true
+        },
+        {
+            "id": 186,
+            "text": "今日、閉まりかけのエレベーターに乗り込みましたか？",
+            "category": "quirky",
+            "isQuirky": true
+        },
+        {
+            "id": 187,
+            "text": "今日、人生で何回目かのロールパンを食べましたか？",
+            "category": "quirky",
+            "isQuirky": true
+        },
+        {
+            "id": 188,
+            "text": "今日の天気予報と実際の天気を比べましたか？",
+            "category": "mindfulness",
+            "isQuirky": false
+        },
+        {
+            "id": 189,
+            "text": "今日一番良いことは何だったか、少し思い返しましたか？",
+            "category": "mindfulness",
+            "isQuirky": false
+        },
+        {
+            "id": 190,
+            "text": "今日、自分の長所を一つでも思い浮かべましたか？",
+            "category": "mindfulness",
+            "isQuirky": false
+        },
+        {
+            "id": 191,
+            "text": "今日、誰かに「助けてもらった」と感じる瞬間がありましたか？",
+            "category": "mindfulness",
+            "isQuirky": false
+        },
+        {
+            "id": 192,
+            "text": "今日、自分の価値観に沿った選択ができましたか？",
+            "category": "mindfulness",
+            "isQuirky": false
+        },
+        {
+            "id": 193,
+            "text": "今日、新聞やニュースを少し確認しましたか？",
+            "category": "social",
+            "isQuirky": false
+        },
+        {
+            "id": 194,
+            "text": "今日、何か社会の役に立っていると感じた瞬間がありましたか？",
+            "category": "social",
+            "isQuirky": false
+        },
+        {
+            "id": 195,
+            "text": "今日、電気やガスを少し節約しようと意識しましたか？",
+            "category": "social",
+            "isQuirky": false
+        },
+        {
+            "id": 196,
+            "text": "今日、歩きスマホをせずに歩けましたか？",
+            "category": "social",
+            "isQuirky": false
+        },
+        {
+            "id": 197,
+            "text": "今日、誰かの荷物を少し手伝いましたか？",
+            "category": "social",
+            "isQuirky": false
+        },
+        {
+            "id": 198,
+            "text": "今日のデスクの上を片付けて帰りましたか？",
+            "category": "work",
+            "isQuirky": false
+        },
+        {
+            "id": 199,
+            "text": "今日、仕事の中で「楽しい」と感じた瞬間がありましたか？",
+            "category": "work",
+            "isQuirky": false
+        },
+        {
+            "id": 200,
+            "text": "上司や同僚に報告・連絡・相談ができましたか？",
+            "category": "work",
+            "isQuirky": false
+        },
+        {
+            "id": 201,
+            "text": "今日の業務を自分なりに改善できた点がありましたか？",
+            "category": "work",
+            "isQuirky": false
+        },
+        {
+            "id": 202,
+            "text": "今日、新しいスキルや知識を仕事に活かせましたか？",
+            "category": "work",
+            "isQuirky": false
+        },
+        {
+            "id": 203,
+            "text": "今日、仕事のことを誰かに相談できましたか？",
+            "category": "work",
+            "isQuirky": false
+        },
+        {
+            "id": 204,
+            "text": "今日の通勤・通学をうまく乗り越えましたか？",
+            "category": "health",
+            "isQuirky": false
+        },
+        {
+            "id": 205,
+            "text": "今日、手洗い・うがいを意識しましたか？",
+            "category": "health",
+            "isQuirky": false
+        },
+        {
+            "id": 206,
+            "text": "今日は昨日より少し楽に過ごせましたか？",
+            "category": "health",
+            "isQuirky": false
+        },
+        {
+            "id": 207,
+            "text": "今日の自分の気持ちを、ひとことで表すとしたら何かを考えましたか？",
+            "category": "mindfulness",
+            "isQuirky": false
+        },
+        {
+            "id": 208,
+            "text": "今日、意地を張りすぎずに柔軟に対応できましたか？",
+            "category": "mindfulness",
+            "isQuirky": false
+        },
+        {
+            "id": 209,
+            "text": "今日、あえて「ゆっくりする」という選択をしましたか？",
+            "category": "rest",
+            "isQuirky": false
+        },
+        {
+            "id": 210,
+            "text": "今日の睡眠は十分だったと感じましたか？",
+            "category": "rest",
+            "isQuirky": false
+        },
+        {
+            "id": 211,
+            "text": "今日、行ったことのないお店やスポットに立ち寄りましたか？",
+            "category": "hobby",
+            "isQuirky": false
+        },
+        {
+            "id": 212,
+            "text": "今日、気になる記事や動画をブックマークしましたか？",
+            "category": "hobby",
+            "isQuirky": false
+        },
+        {
+            "id": 213,
+            "text": "今日、友達や家族に近況を報告しましたか？",
+            "category": "communication",
+            "isQuirky": false
+        },
+        {
+            "id": 214,
+            "text": "今日、誰かに連絡しようと思って気づかず時間が経ってしまいましたか？",
+            "category": "communication",
+            "isQuirky": false
+        },
+        {
+            "id": 215,
+            "text": "今日、ひとりで静かに過ごす時間を確保できましたか？",
+            "category": "rest",
+            "isQuirky": false
+        },
+        {
+            "id": 216,
+            "text": "今日のランチ代を意識しましたか？",
+            "category": "finance",
+            "isQuirky": false
+        },
+        {
+            "id": 217,
+            "text": "今日、電子決済やポイントを活用しましたか？",
+            "category": "finance",
+            "isQuirky": false
+        },
+        {
+            "id": 218,
+            "text": "今日、何か捨てるかどうか迷ったものはありましたか？",
+            "category": "selfcare",
+            "isQuirky": false
+        },
+        {
+            "id": 219,
+            "text": "今日の自分の衣服がTPO（時と場所）に合っていた気がしますか？",
+            "category": "selfcare",
+            "isQuirky": false
+        },
+        {
+            "id": 220,
+            "text": "今日、好きな香りがするものに触れましたか？",
+            "category": "selfcare",
+            "isQuirky": false
+        },
+        {
+            "id": 221,
+            "text": "今日、窓を開けて換気しましたか？",
+            "category": "selfcare",
+            "isQuirky": false
+        },
+        {
+            "id": 222,
+            "text": "洗い物や洗い物を溜めずに処理できましたか？",
+            "category": "selfcare",
+            "isQuirky": false
+        },
+        {
+            "id": 223,
+            "text": "今日、自転車や徒歩を選んで体を動かしましたか？",
+            "category": "health",
+            "isQuirky": false
+        },
+        {
+            "id": 224,
+            "text": "今日、意識せず笑顔になった瞬間がありましたか？",
+            "category": "mindfulness",
+            "isQuirky": false
+        },
+        {
+            "id": 225,
+            "text": "今日、植物や花に気づいた瞬間がありましたか？",
+            "category": "mindfulness",
+            "isQuirky": false
+        }
+    ]
+}

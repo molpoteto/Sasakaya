@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#6B4F8C" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="ささやかチェック" />
+  <meta name="description" content="今日のあなたをやさしくねぎらう、ゆるい振り返りアプリ。日本の社会人向け・自己肯定感アップアプリ。" />
+  <title>日々のささやかチェック</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/png" href="./icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="./icons/icon-192.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="bg-decoration"></div>
+  <div id="app">
+
+    <!-- ─── スタート画面 ─────────────────────── -->
+    <section class="view active" id="view-start" role="main" aria-label="スタート画面">
+      <div class="logo-wrap">
+        <div class="logo-icon" aria-hidden="true">🌸</div>
+        <h1 class="logo-title">日々のささやかチェック</h1>
+        <p class="logo-subtitle">今日のあなたを、やさしくねぎらうアプリですわ</p>
+      </div>
+
+      <div class="start-desc">
+        仕事終わりや就寝前に、今日の自分の行動をゆるく振り返りましょう。<br />
+        できても、できなくても、大丈夫ですわ。
+      </div>
+
+      <button class="btn btn-primary" id="btn-start" disabled aria-label="チェックをはじめる">
+        読み込み中…
+      </button>
+    </section>
+
+    <!-- ─── 質問画面 ─────────────────────────── -->
+    <section class="view" id="view-question" role="main" aria-label="質問画面">
+      <div class="progress-bar-wrap" aria-hidden="true">
+        <div class="progress-bar-fill" id="progress-bar-fill"></div>
+      </div>
+
+      <p class="question-counter" id="question-counter" aria-live="polite">1 / 30</p>
+
+      <div class="question-card" role="region" aria-label="質問">
+        <span class="question-tag" id="question-tag">💼 仕事</span>
+        <p class="question-text" id="question-text">質問が表示されますわ</p>
+      </div>
+
+      <div class="answer-row" role="group" aria-label="回答ボタン">
+        <button class="btn btn-yes" id="btn-yes" aria-label="はい">
+          ✓ はい
+        </button>
+        <button class="btn btn-no" id="btn-no" aria-label="いいえ">
+          ✗ いいえ
+        </button>
+      </div>
+
+      <div class="message-card" id="msg-card" role="status" aria-live="polite"></div>
+
+      <div class="nav-row" id="nav-row" style="display:none;" role="group" aria-label="ナビゲーション">
+        <button class="btn btn-next" id="btn-next" aria-label="次の質問へ">
+          次へ →
+        </button>
+        <button class="btn btn-finish" id="btn-finish" aria-label="今日はここまで">
+          ✦ 満足した
+        </button>
+      </div>
+    </section>
+
+    <!-- ─── 終了画面 ─────────────────────────── -->
+    <section class="view" id="view-end" role="main" aria-label="終了画面">
+      <div class="end-illustration" aria-hidden="true">🌙</div>
+
+      <h2 class="end-title">今日もお疲れさまでしたわ</h2>
+
+      <div class="end-message-card" id="closing-message" role="status" aria-live="polite">
+        本日もお疲れさまでしたわ。よく頑張りましたのよ。
+      </div>
+
+      <div class="end-stats" id="end-stats" aria-label="今日の振り返り統計">
+        今日の振り返りが完了しましたわ。
+      </div>
+
+      <button class="btn btn-restart" id="btn-restart" aria-label="もう一度はじめる">
+        ✦ もう一度はじめる
+      </button>
+    </section>
+
+  </div><!-- /#app -->
+
+  <script src="./app.js"></script>
+</body>
+</html>
